@@ -132,11 +132,11 @@
     {
       "month": "2026-10",
       "tokenPayout": {
-        "date": "",
+        "date": "2026-12-07T11:16:06.244Z",
         "totalPayout": 3734.7055,
         "payoutPerToken": 0,
-        "txHash": "",
-        "orderHash": "",
+        "txHash": "0xfd3a66eda8095a603c288362b45f2676ff7373e4d1619a09269de03d520d03f9",
+        "orderHash": "0xb303aad0c008bc11a0dc16d0e01ba3f9cfbf30d59581e6368a081934e7b12e1e",
         "note": "October monthly payment + 1/12 pending distributions"
       }
     }
