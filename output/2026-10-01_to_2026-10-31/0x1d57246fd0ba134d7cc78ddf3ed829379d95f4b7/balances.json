@@ -1,0 +1,403 @@
+{
+  "snapshots": [
+    {
+      "blockNumber": 52031621,
+      "timestamp": 0,
+      "day": 1
+    },
+    {
+      "blockNumber": 52044900,
+      "timestamp": 0,
+      "day": 1
+    },
+    {
+      "blockNumber": 52076130,
+      "timestamp": 0,
+      "day": 2
+    },
+    {
+      "blockNumber": 52091225,
+      "timestamp": 0,
+      "day": 2
+    },
+    {
+      "blockNumber": 52129615,
+      "timestamp": 0,
+      "day": 3
+    },
+    {
+      "blockNumber": 52137546,
+      "timestamp": 0,
+      "day": 3
+    },
+    {
+      "blockNumber": 52183414,
+      "timestamp": 0,
+      "day": 4
+    },
+    {
+      "blockNumber": 52168788,
+      "timestamp": 0,
+      "day": 4
+    },
+    {
+      "blockNumber": 52196154,
+      "timestamp": 0,
+      "day": 5
+    },
+    {
+      "blockNumber": 52220101,
+      "timestamp": 0,
+      "day": 5
+    },
+    {
+      "blockNumber": 52248719,
+      "timestamp": 0,
+      "day": 6
+    },
+    {
+      "blockNumber": 52229555,
+      "timestamp": 0,
+      "day": 6
+    },
+    {
+      "blockNumber": 52305506,
+      "timestamp": 0,
+      "day": 7
+    },
+    {
+      "blockNumber": 52313948,
+      "timestamp": 0,
+      "day": 7
+    },
+    {
+      "blockNumber": 52334293,
+      "timestamp": 0,
+      "day": 8
+    },
+    {
+      "blockNumber": 52321567,
+      "timestamp": 0,
+      "day": 8
+    },
+    {
+      "blockNumber": 52371830,
+      "timestamp": 0,
+      "day": 9
+    },
+    {
+      "blockNumber": 52390237,
+      "timestamp": 0,
+      "day": 9
+    },
+    {
+      "blockNumber": 52425541,
+      "timestamp": 0,
+      "day": 10
+    },
+    {
+      "blockNumber": 52433178,
+      "timestamp": 0,
+      "day": 10
+    },
+    {
+      "blockNumber": 52483597,
+      "timestamp": 0,
+      "day": 11
+    },
+    {
+      "blockNumber": 52483628,
+      "timestamp": 0,
+      "day": 11
+    },
+    {
+      "blockNumber": 52525473,
+      "timestamp": 0,
+      "day": 12
+    },
+    {
+      "blockNumber": 52501362,
+      "timestamp": 0,
+      "day": 12
+    },
+    {
+      "blockNumber": 52547837,
+      "timestamp": 0,
+      "day": 13
+    },
+    {
+      "blockNumber": 52554777,
+      "timestamp": 0,
+      "day": 13
+    },
+    {
+      "blockNumber": 52598789,
+      "timestamp": 0,
+      "day": 14
+    },
+    {
+      "blockNumber": 52608820,
+      "timestamp": 0,
+      "day": 14
+    },
+    {
+      "blockNumber": 52620049,
+      "timestamp": 0,
+      "day": 15
+    },
+    {
+      "blockNumber": 52655426,
+      "timestamp": 0,
+      "day": 15
+    },
+    {
+      "blockNumber": 52660017,
+      "timestamp": 0,
+      "day": 16
+    },
+    {
+      "blockNumber": 52668856,
+      "timestamp": 0,
+      "day": 16
+    },
+    {
+      "blockNumber": 52744655,
+      "timestamp": 0,
+      "day": 17
+    },
+    {
+      "blockNumber": 52722271,
+      "timestamp": 0,
+      "day": 17
+    },
+    {
+      "blockNumber": 52775006,
+      "timestamp": 0,
+      "day": 18
+    },
+    {
+      "blockNumber": 52781126,
+      "timestamp": 0,
+      "day": 18
+    },
+    {
+      "blockNumber": 52791664,
+      "timestamp": 0,
+      "day": 19
+    },
+    {
+      "blockNumber": 52809291,
+      "timestamp": 0,
+      "day": 19
+    },
+    {
+      "blockNumber": 52835913,
+      "timestamp": 0,
+      "day": 20
+    },
+    {
+      "blockNumber": 52859532,
+      "timestamp": 0,
+      "day": 20
+    },
+    {
+      "blockNumber": 52889674,
+      "timestamp": 0,
+      "day": 21
+    },
+    {
+      "blockNumber": 52918393,
+      "timestamp": 0,
+      "day": 21
+    },
+    {
+      "blockNumber": 52925065,
+      "timestamp": 0,
+      "day": 22
+    },
+    {
+      "blockNumber": 52922632,
+      "timestamp": 0,
+      "day": 22
+    },
+    {
+      "blockNumber": 52984308,
+      "timestamp": 0,
+      "day": 23
+    },
+    {
+      "blockNumber": 52992525,
+      "timestamp": 0,
+      "day": 23
+    },
+    {
+      "blockNumber": 53042275,
+      "timestamp": 0,
+      "day": 24
+    },
+    {
+      "blockNumber": 53024028,
+      "timestamp": 0,
+      "day": 24
+    },
+    {
+      "blockNumber": 53056938,
+      "timestamp": 0,
+      "day": 25
+    },
+    {
+      "blockNumber": 53068173,
+      "timestamp": 0,
+      "day": 25
+    },
+    {
+      "blockNumber": 53100917,
+      "timestamp": 0,
+      "day": 26
+    },
+    {
+      "blockNumber": 53101253,
+      "timestamp": 0,
+      "day": 26
+    },
+    {
+      "blockNumber": 53155107,
+      "timestamp": 0,
+      "day": 27
+    },
+    {
+      "blockNumber": 53138434,
+      "timestamp": 0,
+      "day": 27
+    },
+    {
+      "blockNumber": 53189580,
+      "timestamp": 0,
+      "day": 28
+    },
+    {
+      "blockNumber": 53214357,
+      "timestamp": 0,
+      "day": 28
+    },
+    {
+      "blockNumber": 53259424,
+      "timestamp": 0,
+      "day": 29
+    },
+    {
+      "blockNumber": 53225019,
+      "timestamp": 0,
+      "day": 29
+    },
+    {
+      "blockNumber": 53272175,
+      "timestamp": 0,
+      "day": 30
+    },
+    {
+      "blockNumber": 53271475,
+      "timestamp": 0,
+      "day": 30
+    },
+    {
+      "blockNumber": 53338728,
+      "timestamp": 0,
+      "day": 31
+    },
+    {
+      "blockNumber": 53314129,
+      "timestamp": 0,
+      "day": 31
+    }
+  ],
+  "tokenProportions": {
+    "0x1d57246fd0ba134d7cc78ddf3ed829379d95f4b7": {
+      "0x513603aa35e07a6e899e351168a45f8005f7032e": {
+        "balance": "6591064410311131079411",
+        "proportion": 0.18308512250864278,
+        "reward": "683769014001201971200"
+      },
+      "0x1d56a5ed5cbeaa8885bb61c820b7f897da00531c": {
+        "balance": "16083121440000000000000",
+        "proportion": 0.44675337333333337,
+        "reward": "1668492280531553353728"
+      },
+      "0x66147ec1f1d518b1c1710d79536cdbeabc3d1e71": {
+        "balance": "2491000000000000000000",
+        "proportion": 0.06919444444444436,
+        "reward": "258420872236110807040"
+      },
+      "0x47a92c6ad39044362f8dd4f87036d2e0c147ad81": {
+        "balance": "1900000000000000000000",
+        "proportion": 0.05277777777777772,
+        "reward": "197109456944444243968"
+      },
+      "0x240a69cb275ae0635a5ca05cd3b4c1de1f9b7693": {
+        "balance": "11000000000000000000",
+        "proportion": 0.0003055555555555555,
+        "reward": "1141160013888888576"
+      },
+      "0xa2fe1d4145443ebc027f15c9f7ca27f7e9fd5f33": {
+        "balance": "1500000000000000000000",
+        "proportion": 0.04166666666666666,
+        "reward": "155612729166666629120"
+      },
+      "0x672504bd016b4345928d15a97097438bc1312471": {
+        "balance": "916890296000000000000",
+        "proportion": 0.02546917488888889,
+        "reward": "95119867537995218944"
+      },
+      "0x794428941d4c0bbc589b9571e065b023a3f4b5cb": {
+        "balance": "1500000000000000000",
+        "proportion": 0.00004166666666666669,
+        "reward": "155612729166666752"
+      },
+      "0xc56bf5a78098115cf31de85feef41895c7b1605d": {
+        "balance": "61240000000000000000",
+        "proportion": 0.0017011111111111114,
+        "reward": "6353149022777778176"
+      },
+      "0xe1c85f50efff8184868c7305923f8d148cea5ad4": {
+        "balance": "329000000000000000000",
+        "proportion": 0.00913888888888888,
+        "reward": "34131058597222191104"
+      },
+      "0x36e0ec4fec9419267d4c7003ee215e61411cb7ef": {
+        "balance": "5000000000000000000",
+        "proportion": 0.00013888888888888883,
+        "reward": "518709097222222016"
+      },
+      "0xefc026c271a54071bfa7c0679e3509cace1769d5": {
+        "balance": "1100000000000000000000",
+        "proportion": 0.030555555555555506,
+        "reward": "114116001388888702976"
+      },
+      "0xb056e8e084cbb0f2fa65421be98804a767c2fcf1": {
+        "balance": "20000000000000000000",
+        "proportion": 0.0005555555555555553,
+        "reward": "2074836388888888064"
+      },
+      "0x2305a370e186a87f3dffd08c9a0b1f31e9520249": {
+        "balance": "28308263999999998000",
+        "proportion": 0.0007863406666666676,
+        "reward": "2936750812673670144"
+      },
+      "0xbd17b1069816c3194e8a7a264f32b8f037d82f8e": {
+        "balance": "4404651368372856529550",
+        "proportion": 0.12235142689924589,
+        "reward": "456946546973461512192"
+      },
+      "0xe522cb4a5fcb2eb31a52ff41a4653d85a4fd7c9d": {
+        "balance": "549409736242703510100",
+        "proportion": 0.015261381562297305,
+        "reward": "56996765658310336512"
+      },
+      "0x7177b9d00bb5dbcaaf069cc63190902763783b09": {
+        "balance": "7814485073308880939",
+        "proportion": 0.00021706902981413572,
+        "reward": "810688899526516608"
+      }
+    }
+  }
+}

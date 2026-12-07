@@ -1,0 +1,320 @@
+{
+  "generatedAt": "2026-12-07T09:07:05.571Z",
+  "totalSnapshots": 62,
+  "network": "Base",
+  "dataSource": "Hypersync",
+  "startTimestamp": 1790812800,
+  "endTimestamp": 1793491199,
+  "snapshots": [
+    {
+      "blockNumber": 52024017,
+      "timestamp": 0,
+      "day": 1
+    },
+    {
+      "blockNumber": 52025156,
+      "timestamp": 0,
+      "day": 1
+    },
+    {
+      "blockNumber": 52059996,
+      "timestamp": 0,
+      "day": 2
+    },
+    {
+      "blockNumber": 52080032,
+      "timestamp": 0,
+      "day": 2
+    },
+    {
+      "blockNumber": 52127771,
+      "timestamp": 0,
+      "day": 3
+    },
+    {
+      "blockNumber": 52136811,
+      "timestamp": 0,
+      "day": 3
+    },
+    {
+      "blockNumber": 52172405,
+      "timestamp": 0,
+      "day": 4
+    },
+    {
+      "blockNumber": 52166325,
+      "timestamp": 0,
+      "day": 4
+    },
+    {
+      "blockNumber": 52224281,
+      "timestamp": 0,
+      "day": 5
+    },
+    {
+      "blockNumber": 52195117,
+      "timestamp": 0,
+      "day": 5
+    },
+    {
+      "blockNumber": 52249290,
+      "timestamp": 0,
+      "day": 6
+    },
+    {
+      "blockNumber": 52240766,
+      "timestamp": 0,
+      "day": 6
+    },
+    {
+      "blockNumber": 52308181,
+      "timestamp": 0,
+      "day": 7
+    },
+    {
+      "blockNumber": 52299500,
+      "timestamp": 0,
+      "day": 7
+    },
+    {
+      "blockNumber": 52319511,
+      "timestamp": 0,
+      "day": 8
+    },
+    {
+      "blockNumber": 52318684,
+      "timestamp": 0,
+      "day": 8
+    },
+    {
+      "blockNumber": 52393287,
+      "timestamp": 0,
+      "day": 9
+    },
+    {
+      "blockNumber": 52395860,
+      "timestamp": 0,
+      "day": 9
+    },
+    {
+      "blockNumber": 52417565,
+      "timestamp": 0,
+      "day": 10
+    },
+    {
+      "blockNumber": 52418342,
+      "timestamp": 0,
+      "day": 10
+    },
+    {
+      "blockNumber": 52457167,
+      "timestamp": 0,
+      "day": 11
+    },
+    {
+      "blockNumber": 52449023,
+      "timestamp": 0,
+      "day": 11
+    },
+    {
+      "blockNumber": 52503700,
+      "timestamp": 0,
+      "day": 12
+    },
+    {
+      "blockNumber": 52490633,
+      "timestamp": 0,
+      "day": 12
+    },
+    {
+      "blockNumber": 52557982,
+      "timestamp": 0,
+      "day": 13
+    },
+    {
+      "blockNumber": 52548134,
+      "timestamp": 0,
+      "day": 13
+    },
+    {
+      "blockNumber": 52609665,
+      "timestamp": 0,
+      "day": 14
+    },
+    {
+      "blockNumber": 52610547,
+      "timestamp": 0,
+      "day": 14
+    },
+    {
+      "blockNumber": 52628006,
+      "timestamp": 0,
+      "day": 15
+    },
+    {
+      "blockNumber": 52629595,
+      "timestamp": 0,
+      "day": 15
+    },
+    {
+      "blockNumber": 52678220,
+      "timestamp": 0,
+      "day": 16
+    },
+    {
+      "blockNumber": 52695960,
+      "timestamp": 0,
+      "day": 16
+    },
+    {
+      "blockNumber": 52707409,
+      "timestamp": 0,
+      "day": 17
+    },
+    {
+      "blockNumber": 52717820,
+      "timestamp": 0,
+      "day": 17
+    },
+    {
+      "blockNumber": 52762238,
+      "timestamp": 0,
+      "day": 18
+    },
+    {
+      "blockNumber": 52788321,
+      "timestamp": 0,
+      "day": 18
+    },
+    {
+      "blockNumber": 52798978,
+      "timestamp": 0,
+      "day": 19
+    },
+    {
+      "blockNumber": 52807340,
+      "timestamp": 0,
+      "day": 19
+    },
+    {
+      "blockNumber": 52862468,
+      "timestamp": 0,
+      "day": 20
+    },
+    {
+      "blockNumber": 52875536,
+      "timestamp": 0,
+      "day": 20
+    },
+    {
+      "blockNumber": 52901908,
+      "timestamp": 0,
+      "day": 21
+    },
+    {
+      "blockNumber": 52915463,
+      "timestamp": 0,
+      "day": 21
+    },
+    {
+      "blockNumber": 52941080,
+      "timestamp": 0,
+      "day": 22
+    },
+    {
+      "blockNumber": 52955762,
+      "timestamp": 0,
+      "day": 22
+    },
+    {
+      "blockNumber": 52985268,
+      "timestamp": 0,
+      "day": 23
+    },
+    {
+      "blockNumber": 52965893,
+      "timestamp": 0,
+      "day": 23
+    },
+    {
+      "blockNumber": 53026077,
+      "timestamp": 0,
+      "day": 24
+    },
+    {
+      "blockNumber": 53005882,
+      "timestamp": 0,
+      "day": 24
+    },
+    {
+      "blockNumber": 53050588,
+      "timestamp": 0,
+      "day": 25
+    },
+    {
+      "blockNumber": 53061883,
+      "timestamp": 0,
+      "day": 25
+    },
+    {
+      "blockNumber": 53131170,
+      "timestamp": 0,
+      "day": 26
+    },
+    {
+      "blockNumber": 53121848,
+      "timestamp": 0,
+      "day": 26
+    },
+    {
+      "blockNumber": 53138339,
+      "timestamp": 0,
+      "day": 27
+    },
+    {
+      "blockNumber": 53134939,
+      "timestamp": 0,
+      "day": 27
+    },
+    {
+      "blockNumber": 53196412,
+      "timestamp": 0,
+      "day": 28
+    },
+    {
+      "blockNumber": 53218913,
+      "timestamp": 0,
+      "day": 28
+    },
+    {
+      "blockNumber": 53260917,
+      "timestamp": 0,
+      "day": 29
+    },
+    {
+      "blockNumber": 53252819,
+      "timestamp": 0,
+      "day": 29
+    },
+    {
+      "blockNumber": 53279651,
+      "timestamp": 0,
+      "day": 30
+    },
+    {
+      "blockNumber": 53288412,
+      "timestamp": 0,
+      "day": 30
+    },
+    {
+      "blockNumber": 53344998,
+      "timestamp": 0,
+      "day": 31
+    },
+    {
+      "blockNumber": 53312734,
+      "timestamp": 0,
+      "day": 31
+    }
+  ]
+}
